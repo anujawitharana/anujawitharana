@@ -1,10 +1,10 @@
 <div align="center">
 
-  <!-- Animated Header Wavy Banner -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:10b981,70:6366f1,100:080b11&height=210&section=header&text=Anuja%20Witharana&fontSize=42&fontAlignY=38&fontColor=ffffff&desc=Computer%20Science%20Graduate%20%E2%80%A2%20Web%20%26%20Backend%20Development&descAlignY=58&descAlign=50&descSize=16" alt="Anuja Witharana Header Banner" width="100%" />
+  <!-- Local banner so the name remains visible if image services are unavailable -->
+  <img src="./assets/banner.svg" alt="Anuja Witharana — Computer Science graduate building for the web" width="100%" />
 
   <!-- Animated Typing SVG -->
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=2800&pause=1000&color=10B981&center=true&vCenter=true&width=700&lines=Computer+Science+Graduate+%F0%9F%8E%93;Next.js+%E2%80%A2+TypeScript+%E2%80%A2+Python+%E2%80%A2+FastAPI+%E2%80%A2+PostgreSQL+%E2%9A%A1;Building+Scalable+Full-Stack+Web+%26+Backend+Systems+%F0%9F%9A%80;Clean+Architecture+%E2%80%A2+Automation+%E2%80%A2+Distributed+Systems+%F0%9F%9B%A0%EF%B8%8F" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=2800&pause=1000&color=10B981&center=true&vCenter=true&width=700&lines=Computer+Science+Graduate+%F0%9F%8E%93;Next.js+%E2%80%A2+TypeScript+%E2%80%A2+Python+%E2%80%A2+FastAPI+%E2%80%A2+PostgreSQL+%E2%9A%A1;Building+Modern+Web+Applications+%F0%9F%9A%80;Clean+Architecture+%E2%80%A2+Automation+%E2%80%A2+Distributed+Systems+%F0%9F%9B%A0%EF%B8%8F" alt="Typing SVG" />
 
   <br/><br/>
 
@@ -46,7 +46,7 @@
 
 ## 🌟 About Me
 
-Computer Science graduate from **Edith Cowan University (ECU)**, interested in backend systems and full-stack web applications with **Next.js & FastAPI**, relational databases, and distributed architectures.
+Computer Science graduate from **Edith Cowan University (ECU)**, building web applications with **Next.js & FastAPI**. Interested in clean APIs, relational databases, and distributed architectures.
 
 - 🎓 **Education**: Bachelor of Computer Science (Software Engineering), ECU — *Graduated*.
 - ⚡ **Core Focus**: High-performance HTTP REST APIs, modern reactive frontends, and automated workflows.
@@ -94,8 +94,8 @@ Computer Science graduate from **Edith Cowan University (ECU)**, interested in b
 
   <br/><br/>
 
-  <!-- Footer Wave Banner -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,70:10b981,100:080b11&height=110&section=footer" alt="Footer Banner" width="100%" />
+  <!-- Footer wave -->
+  <img src="./assets/footer.svg" alt="Decorative footer wave" width="100%" />
 
   <p><sub>© 2026 <b>Anuja Witharana</b></sub></p>
 
