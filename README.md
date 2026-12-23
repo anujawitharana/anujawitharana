@@ -53,31 +53,11 @@ Computer Science graduate from **Edith Cowan University (ECU)**, building web ap
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
-<div align="center">
-
-### 💻 Languages
-<p>
-  <img src="https://skillicons.dev/icons?i=py,ts,js,html,css" alt="Languages" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,nextjs,ts,js,fastapi,flutter,mysql,postgres,docker,git,html,css" alt="Tech Stack" />
 </p>
-
-### ⚡ Frameworks & Libraries
-<p>
-  <img src="https://skillicons.dev/icons?i=nextjs,fastapi,flutter" alt="Frameworks & Libraries" />
-</p>
-
-### 🗄️ Databases & Systems
-<p>
-  <img src="https://skillicons.dev/icons?i=mysql,postgres" alt="Databases" />
-</p>
-
-### 🛠️ Developer Tools & DevOps
-<p>
-  <img src="https://skillicons.dev/icons?i=docker,git" alt="Developer Tools" />
-</p>
-
-</div>
 
 ---
 

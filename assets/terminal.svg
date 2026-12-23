@@ -90,7 +90,7 @@
   <g class="code-text" transform="translate(30, 75)">
     <!-- Line 1 -->
     <text y="0">
-      <tspan class="keyword">class</tspan> <tspan class="class-name">SoftwareEngineer</tspan>:
+      <tspan class="keyword">class</tspan> <tspan class="class-name">DeveloperProfile</tspan>:
     </text>
 
     <!-- Line 2 -->
@@ -115,7 +115,7 @@
 
     <!-- Line 6 -->
     <text y="130" x="40">
-      <tspan class="variable">self</tspan>.<tspan class="property">core_focus</tspan> = [<tspan class="string">"Full-Stack Web"</tspan>, <tspan class="string">"Backend Engineering"</tspan>, <tspan class="string">"Distributed Systems"</tspan>]
+      <tspan class="variable">self</tspan>.<tspan class="property">core_focus</tspan> = [<tspan class="string">"Web Applications"</tspan>, <tspan class="string">"APIs"</tspan>, <tspan class="string">"Distributed Systems"</tspan>]
     </text>
 
     <!-- Line 7 -->
